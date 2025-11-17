@@ -10,8 +10,8 @@ CSA-IOT doesn't provide binaries for this tool, so I built one for you.
 
 ### AppImage
 
-Just download the `chip-cert.AppImage` from the root of this repository. It's a
-fully self-contained executable for x86-64 Linux.
+Just download the [`chip-cert.AppImage` from the root of this repository](https://raw.githubusercontent.com/portasynthinca3/chip-cert/refs/heads/master/chip-cert-x86_64.AppImage).
+It's a fully self-contained executable for x86-64 Linux.
 
 Example usage:
 ```

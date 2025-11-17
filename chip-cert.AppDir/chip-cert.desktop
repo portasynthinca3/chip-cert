@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=chip-cert
+Exec=chip-cert
+Icon=chip-cert
+Type=Application
+Categories=Utility;
+Terminal=true
